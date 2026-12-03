@@ -584,11 +584,8 @@ application records by status.
 **Type:** Academic / Portfolio Project\
 **Primary technologies:** Python, Flask, SQLite, SQL, HTML, CSS,
 JavaScript
-
+**Name:** Shivani Chinthala
+**Email:** chinthala.shivani0@gmail.com
 For questions or suggestions, please open an issue in the GitHub
 repository.
 
-## License
-
-No license has been specified yet. Add a `LICENSE` file if you intend to
-publish the project with explicit reuse permissions.
